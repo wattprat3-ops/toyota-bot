@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toyota Messenger Bot</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #EB0A1E;
+      font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 48px 40px;
+      max-width: 420px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+    }
+
+    .logo {
+      font-size: 52px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+      letter-spacing: -0.3px;
+    }
+
+    .sub {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 28px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f0faf4;
+      border: 1.5px solid #22c55e;
+      border-radius: 24px;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #16a34a;
+      margin-bottom: 28px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    .endpoint {
+      background: #f5f5f5;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+      color: #444;
+      word-break: break-all;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .endpoint span {
+      color: #EB0A1E;
+      font-weight: 700;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #999;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">🚗</div>
+    <h1>Toyota Messenger Bot</h1>
+    <p class="sub">ระบบตอบกลับอัตโนมัติด้วย AI สำหรับ Facebook Page</p>
+
+    <div class="status">
+      <div class="dot"></div>
+      ระบบทำงานปกติ
+    </div>
+
+    <div class="endpoint">
+      <span>Webhook URL:</span><br />
+      https://your-project.vercel.app<span>/api/webhook</span>
+    </div>
+
+    <p class="note">
+      Powered by Claude AI + Facebook Messenger API<br />
+      ตอบกลับอัตโนมัติ 24 ชั่วโมง ทุกวัน
+    </p>
+  </div>
+</body>
+</html>

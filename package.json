@@ -1,0 +1,9 @@
+{
+  "name": "toyota-messenger-bot",
+  "version": "1.0.0",
+  "description": "Toyota Facebook Messenger Bot powered by Claude AI",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
